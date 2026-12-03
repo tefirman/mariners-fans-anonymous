@@ -50,7 +50,7 @@ Regular-season matchups only, 2003&ndash;present (2026 counted through Week 12),
 
 Regular-season games only, 2003&ndash;present. Points per game puts seasons of different lengths (13 or 14 games) on equal footing. A season still in progress is marked with an asterisk (\*) and its games played so far; it can move up or down the tables until its regular season ends. A partial season total can't be a season low, so in-progress seasons are left out of the lowest season point total table.
 
-The league switched from standard (0 PPR) to half PPR scoring in 2026 ([Rule Change #2](bylaws.md#13-rule-changes-and-amendments)). So that old and new scores stay comparable, **every score in these tables is shown in standard scoring**. 2026 scores are converted by subtracting 0.5 points per reception by a team's starters, and those entries are marked with a dagger (†). A double dagger (‡) marks a 2026 game whose result flipped under the conversion, so the winner listed is the standard-scoring winner and not the real one.
+The league switched from standard (0 PPR) to half PPR scoring in 2026 ([Rule Change #2](bylaws.md#13-rule-changes-and-amendments)) and also began scoring team-defense tackles for loss (0.5 points each). So that old and new scores stay comparable, **every score in these tables is shown in standard scoring**. 2026 scores are converted by removing 0.5 points per reception and 0.5 points per tackle for loss from each team's starters, and those entries are marked with a dagger (†). A double dagger (‡) marks a 2026 game whose result flipped under the conversion, so the winner listed is the standard-scoring winner and not the real one.
 
 **Highest single-game score**
 
@@ -96,7 +96,7 @@ The league switched from standard (0 PPR) to half PPR scoring in 2026 ([Rule Cha
 
 | Manager | Points per game | Season |
 |---|---:|---|
-| Aaron Many | 125.63 † | 2026\* (12 of 14 games) |
+| Aaron Many | 122.63 † | 2026\* (12 of 14 games) |
 | Luke Kartes | 119.64 | 2020 |
 | Tyler Teton | 115.79 | 2018 |
 | Taylor Firman | 112.79 | 2013 |
