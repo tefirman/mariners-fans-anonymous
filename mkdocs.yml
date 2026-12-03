@@ -32,6 +32,9 @@ theme:
 extra_css:
   - stylesheets/extra.css
 
+extra_javascript:
+  - javascripts/sortable-roster.js
+
 nav:
   - Home: index.md
   - By-Laws: bylaws.md

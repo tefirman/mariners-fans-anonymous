@@ -715,3 +715,10 @@ body,
     display: none !important;
   }
 }
+
+/* Click-to-sort headers (Current Roster table) */
+th.mfa-sortable { cursor: pointer; user-select: none; white-space: nowrap; }
+th.mfa-sortable::after { content: " \2195"; opacity: 0.35; font-size: 0.85em; }
+th.mfa-sortable[aria-sort="ascending"]::after { content: " \25B2"; opacity: 1; }
+th.mfa-sortable[aria-sort="descending"]::after { content: " \25BC"; opacity: 1; }
+th.mfa-sortable:focus-visible { outline: 2px solid var(--mfa-gold); outline-offset: -2px; }
