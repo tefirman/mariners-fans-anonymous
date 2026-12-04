@@ -14,13 +14,13 @@
 
 ## 2. Buy-In and Payouts
 
-- **Buy-In:** $200 per team
-- **Total Pot:** $2,400
+- **Buy-In:** $212.50 per team
+- **Total Pot:** $2,550
 
 ### Weekly Payouts
 
-- $50 to the highest scorer of each of the 14 regular-season weeks
-- Total weekly payouts: $700
+- $50 to the highest scorer of each of the 17 weeks of the season (14 regular-season weeks plus the 3 playoff weeks). The playoff-week prize is open to all 12 managers, including eliminated teams
+- Total weekly payouts: $850
 
 ### Season-End Payouts
 
@@ -53,7 +53,7 @@ There is no dedicated TE slot; tight ends are eligible only in W/R/T flex positi
 
 ## 4. Scoring
 
-Head-to-head, half PPR (0.5 points per reception), fractional points, negative points enabled.
+Head-to-head, half PPR (0.5 points per reception), fractional points, negative points enabled. Team defenses also score tackles for loss (see [Defense / Special Teams](#defense-special-teams)).
 
 ### Offense
 
@@ -86,6 +86,7 @@ Head-to-head, half PPR (0.5 points per reception), fractional points, negative p
 | Stat                              | Value |
 |-----------------------------------|-------|
 | Sack                              | 1 pt  |
+| Tackle for Loss                   | 0.5 pts |
 | Interception                      | 2 pts |
 | Fumble Recovery                   | 2 pts |
 | Defensive/ST TD                   | 6 pts |
@@ -234,6 +235,8 @@ A record of amendments proposed at each annual rules meeting and how the league 
 | 8 | Impose a "technology spending cap" limiting per-manager spending on fantasy research | 1 | 11 | 0 | Failed |
 | 9 | Replace the metal champions plaque with a wooden plaque | 12 | 0 | 0 | **Passed** |
 | 10 | Establish the League Historian office and elect Taylor Firman | 11 | 0 | 1 | **Passed** |
+| 11 | Score tackles for loss (0.5 points each) for team defenses | 8 | 4 | 0 | **Passed** |
+| 12 | Increase the buy-in by $12.50 (to $212.50) to extend the $50 weekly high-scorer prize to the three playoff weeks | 12 | 0 | 0 | **Passed** |
 
 </details>
 
