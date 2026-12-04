@@ -118,6 +118,7 @@ Head-to-head, half PPR (0.5 points per reception), fractional points, negative p
 ### Draft Penalties
 
 - **Duplicate Pick:** If a manager announces a player who has already been drafted by another team, that manager must shotgun a beer before the draft proceeds. League-approved substitutions (e.g., hot dog, soda) are permitted on the same terms as the Many Mile.
+- **Landmine:** Before the draft, each manager secretly chooses one player as their landmine. If another manager drafts that player in Round 4 or later, the drafting manager must shotgun a beer, including a manager who drafts their own landmine. The landmine must be a "mid" player: if the player is drafted in the first three rounds, or goes undrafted, the manager who chose the landmine must shotgun instead. League-approved substitutions are permitted on the same terms as above.
 
 ## 6. Waivers and Free Agency
 
@@ -237,6 +238,7 @@ A record of amendments proposed at each annual rules meeting and how the league 
 | 10 | Establish the League Historian office and elect Taylor Firman | 11 | 0 | 1 | **Passed** |
 | 11 | Score tackles for loss (0.5 points each) for team defenses | 8 | 4 | 0 | **Passed** |
 | 12 | Increase the buy-in by $12.50 (to $212.50) to extend the $50 weekly high-scorer prize to the three playoff weeks | 12 | 0 | 0 | **Passed** |
+| 13 | Add a "landmine" draft strategy (see Section 5) | 12 | 0 | 0 | **Passed** |
 
 </details>
 
