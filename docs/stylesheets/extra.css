@@ -507,6 +507,13 @@ body,
   margin-bottom: 16px;
 }
 
+/* A section that ends in a table: the scrollwrap rule above out-ranks the card-closing rule, so restore the gap and bottom padding */
+.mfa-bylaws-content > .md-typeset__scrollwrap:has(+ h2),
+.mfa-bylaws-content > .md-typeset__scrollwrap:last-child {
+  margin-bottom: 16px;
+  padding-bottom: 22px;
+}
+
 .mfa-bylaws-content hr {
   display: none;
 }
